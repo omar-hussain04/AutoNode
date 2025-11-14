@@ -379,9 +379,13 @@ class _RegesterState extends State<Regester> {
                         label: Column(
                           mainAxisSize: MainAxisSize.min,
                           children: const [
-                            Icon(Icons.person_outline, size: 20.0),
+                            Icon(
+                              Icons.person_outline,
+                              size: 20.0,
+                              color: Color(0xffffffff),
+                            ),
                             SizedBox(height: 4.0),
-                            Text('Client'),
+                            Text('Client', style: TextStyle()),
                           ],
                         ),
                       ),

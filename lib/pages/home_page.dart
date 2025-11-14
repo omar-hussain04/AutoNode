@@ -100,23 +100,26 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ),
                   ),
-                  IconButton(
-                    onPressed: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (context) => const Post()),
-                      );
-                    },
-                    icon: Icon(
-                      Icons.add_circle_outline,
-                      color: colorScheme.primary,
-                    ),
-                    style: IconButton.styleFrom(
-                      backgroundColor: colorScheme.primaryContainer.withValues(
-                        alpha: 0.5,
+                  FlexSizedBox(
+                    width: 40.0,
+                    height: 40.0,
+                    child: IconButton(
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (context) => const Post()),
+                        );
+                      },
+                      icon: Icon(
+                        Icons.add_circle_outline,
+                        color: colorScheme.primary,
                       ),
+                      style: IconButton.styleFrom(
+                        backgroundColor: colorScheme.primaryContainer
+                            .withValues(alpha: 0.5),
+                      ),
+                      tooltip: 'Create Post',
                     ),
-                    tooltip: 'Create Post',
                   ),
                   const SizedBox(width: 8.0),
                   IconButton(

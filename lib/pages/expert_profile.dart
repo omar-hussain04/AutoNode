@@ -102,7 +102,7 @@ class ExpertProfile extends StatelessWidget {
                                       fontWeight: FontWeight.bold,
                                       color: Theme.of(
                                         context,
-                                      ).colorScheme.onSurface,
+                                      ).colorScheme.onPrimary,
                                     ),
                               ),
                               const SizedBox(height: 4.0),
@@ -112,7 +112,7 @@ class ExpertProfile extends StatelessWidget {
                                     ?.copyWith(
                                       color: Theme.of(
                                         context,
-                                      ).colorScheme.onSurfaceVariant,
+                                      ).colorScheme.onPrimary,
                                     ),
                               ),
                             ],
