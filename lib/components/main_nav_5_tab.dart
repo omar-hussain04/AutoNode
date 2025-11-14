@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 
-@NowaGenerated({'auto-width': 393.0, 'auto-height': 808.0})
+@NowaGenerated({'auto-width': 393.0, 'auto-height': 70.0})
 class Main_Nav_5_Tab extends StatefulWidget {
   @NowaGenerated({'loader': 'auto-constructor'})
   const Main_Nav_5_Tab({

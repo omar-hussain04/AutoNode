@@ -49,47 +49,6 @@ class _MainNavWithPostState extends State<MainNavWithPost> {
           clipBehavior: Clip.none,
           alignment: Alignment.bottomCenter,
           children: [
-            Container(
-              height: 70.0,
-              padding: const EdgeInsets.symmetric(
-                horizontal: 20.0,
-                vertical: 8.0,
-              ),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
-                children: [
-                  _buildNavItem(
-                    context: context,
-                    icon: Icons.home_outlined,
-                    selectedIcon: Icons.home,
-                    label: 'Home',
-                    index: 0,
-                  ),
-                  _buildNavItem(
-                    context: context,
-                    icon: Icons.people_outline,
-                    selectedIcon: Icons.people,
-                    label: 'Experts',
-                    index: 1,
-                  ),
-                  const SizedBox(width: 60.0),
-                  _buildNavItem(
-                    context: context,
-                    icon: Icons.work_outline,
-                    selectedIcon: Icons.work,
-                    label: 'Jobs',
-                    index: 2,
-                  ),
-                  _buildNavItem(
-                    context: context,
-                    icon: Icons.chat_bubble_outline,
-                    selectedIcon: Icons.chat_bubble,
-                    label: 'Chats',
-                    index: 3,
-                  ),
-                ],
-              ),
-            ),
             Positioned(
               bottom: 20.0,
               child: GestureDetector(
@@ -122,6 +81,53 @@ class _MainNavWithPostState extends State<MainNavWithPost> {
                     color: colorScheme.onPrimary,
                     size: 32.0,
                   ),
+                ),
+              ),
+            ),
+            Positioned(
+              top: 738.0,
+              left: 0.0,
+              width: 393.0,
+              height: 70.0,
+              child: Container(
+                height: 70.0,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 20.0,
+                  vertical: 8.0,
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceAround,
+                  children: [
+                    _buildNavItem(
+                      context: context,
+                      icon: Icons.home_outlined,
+                      selectedIcon: Icons.home,
+                      label: 'Home',
+                      index: 0,
+                    ),
+                    _buildNavItem(
+                      context: context,
+                      icon: Icons.people_outline,
+                      selectedIcon: Icons.people,
+                      label: 'Experts',
+                      index: 1,
+                    ),
+                    const SizedBox(width: 60.0),
+                    _buildNavItem(
+                      context: context,
+                      icon: Icons.work_outline,
+                      selectedIcon: Icons.work,
+                      label: 'Jobs',
+                      index: 2,
+                    ),
+                    _buildNavItem(
+                      context: context,
+                      icon: Icons.chat_bubble_outline,
+                      selectedIcon: Icons.chat_bubble,
+                      label: 'Chats',
+                      index: 3,
+                    ),
+                  ],
                 ),
               ),
             ),

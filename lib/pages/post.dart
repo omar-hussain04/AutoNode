@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/create_job_post.dart';
+import 'package:autonode_1/pages/create_shop_product.dart';
 
 @NowaGenerated()
 class Post extends StatefulWidget {
@@ -164,7 +165,7 @@ class _PostState extends State<Post> {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (context) => CreateShopProduct(),
+                        builder: (context) => const CreateShopProduct(),
                       ),
                     );
                   },
