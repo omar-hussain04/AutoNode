@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
-import 'package:autonode_1/pages/login.dart';
 import 'package:autonode_1/globals/app_state.dart';
+import 'package:autonode_1/pages/login.dart';
 import 'package:autonode_1/pages/profile.dart';
 import 'package:autonode_1/pages/security_settings.dart';
 import 'package:autonode_1/pages/notification_settings.dart';
@@ -132,15 +132,16 @@ class Settings extends StatelessWidget {
   const Settings({super.key});
 
   void _handleLogout(BuildContext context) {
+    final appState = AppState.of(context, listen: false);
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Logout'),
-        content: const Text('Are you sure you want to logout?'),
+        title: Text(appState.translate('dialog_logout_title')),
+        content: Text(appState.translate('dialog_logout_message')),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
-            child: const Text('Cancel'),
+            child: Text(appState.translate('cancel')),
           ),
           FilledButton(
             onPressed: () {
@@ -152,7 +153,7 @@ class Settings extends StatelessWidget {
             style: FilledButton.styleFrom(
               backgroundColor: Theme.of(context).colorScheme.error,
             ),
-            child: const Text('Logout'),
+            child: Text(appState.translate('logout')),
           ),
         ],
       ),
@@ -162,6 +163,9 @@ class Settings extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final appState = AppState.of(context);
+    final currentLanguageName = appState.languageCode == 'en'
+        ? 'English'
+        : 'العربية';
     return Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,
       appBar: AppBar(
@@ -169,7 +173,7 @@ class Settings extends StatelessWidget {
         elevation: 0.0,
         centerTitle: true,
         title: Text(
-          'Settings',
+          appState.translate('settings_title'),
           style: Theme.of(context).textTheme.titleLarge?.copyWith(
             fontWeight: FontWeight.bold,
             color: Theme.of(context).colorScheme.onSurface,
@@ -181,11 +185,11 @@ class Settings extends StatelessWidget {
           child: Column(
             children: [
               _SettingsSection(
-                title: 'Account Management',
+                title: appState.translate('settings_account'),
                 children: [
                   _SettingsTile(
                     icon: Icons.person_outline,
-                    title: 'Edit Profile',
+                    title: appState.translate('settings_edit_profile'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -197,7 +201,7 @@ class Settings extends StatelessWidget {
                   ),
                   _SettingsTile(
                     icon: Icons.lock_outline,
-                    title: 'Account Security',
+                    title: appState.translate('settings_security'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -210,7 +214,7 @@ class Settings extends StatelessWidget {
                 ],
               ),
               _SettingsSection(
-                title: 'App Preferences',
+                title: appState.translate('settings_preferences'),
                 children: [
                   Padding(
                     padding: const EdgeInsets.symmetric(
@@ -237,7 +241,7 @@ class Settings extends StatelessWidget {
                         const SizedBox(width: 16.0),
                         Expanded(
                           child: Text(
-                            'Dark Mode',
+                            appState.translate('settings_dark_mode'),
                             style: Theme.of(context).textTheme.bodyLarge
                                 ?.copyWith(
                                   fontWeight: FontWeight.w500,
@@ -258,7 +262,7 @@ class Settings extends StatelessWidget {
                   ),
                   _SettingsTile(
                     icon: Icons.notifications_outlined,
-                    title: 'Notifications',
+                    title: appState.translate('settings_notifications'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -270,8 +274,8 @@ class Settings extends StatelessWidget {
                   ),
                   _SettingsTile(
                     icon: Icons.language_outlined,
-                    title: 'Language',
-                    subtitle: 'English',
+                    title: appState.translate('settings_language'),
+                    subtitle: currentLanguageName,
                     onTap: () {
                       Navigator.push(
                         context,
@@ -284,11 +288,11 @@ class Settings extends StatelessWidget {
                 ],
               ),
               _SettingsSection(
-                title: 'Legal & Support',
+                title: appState.translate('settings_legal'),
                 children: [
                   _SettingsTile(
                     icon: Icons.help_outline,
-                    title: 'Help & Support',
+                    title: appState.translate('settings_help'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -300,7 +304,7 @@ class Settings extends StatelessWidget {
                   ),
                   _SettingsTile(
                     icon: Icons.description_outlined,
-                    title: 'Terms of Service',
+                    title: appState.translate('settings_terms'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -312,7 +316,7 @@ class Settings extends StatelessWidget {
                   ),
                   _SettingsTile(
                     icon: Icons.shield_outlined,
-                    title: 'Privacy Policy',
+                    title: appState.translate('settings_privacy'),
                     onTap: () {
                       Navigator.push(
                         context,
@@ -328,7 +332,7 @@ class Settings extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.all(16.0),
                 child: Text(
-                  'Version 1.0.0',
+                  '${appState.translate('settings_version')} 1.0.0',
                   style: Theme.of(context).textTheme.bodySmall?.copyWith(
                     color: Theme.of(context).colorScheme.onSurfaceVariant,
                   ),
@@ -358,7 +362,7 @@ class Settings extends StatelessWidget {
                         ),
                         const SizedBox(width: 8.0),
                         Text(
-                          'Logout',
+                          appState.translate('logout'),
                           style: TextStyle(
                             color: Theme.of(context).colorScheme.error,
                             fontSize: 16.0,

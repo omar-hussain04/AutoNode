@@ -7,7 +7,7 @@ import 'package:autonode_1/pages/project_shop.dart';
 import 'package:autonode_1/pages/chats.dart';
 import 'package:autonode_1/components/main_nav_5_tab.dart';
 
-@NowaGenerated()
+@NowaGenerated({'auto-width': 393.0, 'auto-height': 882.0})
 class NavBarPage extends StatefulWidget {
   @NowaGenerated({'loader': 'auto-constructor'})
   const NavBarPage({super.key});

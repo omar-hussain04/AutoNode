@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
+import 'package:autonode_1/globals/app_state.dart';
 
 @NowaGenerated({'auto-width': 393.0, 'auto-height': 70.0})
 class Main_Nav_5_Tab extends StatefulWidget {
@@ -32,6 +33,7 @@ class _Main_Nav_5_TabState extends State<Main_Nav_5_Tab> {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
+    final appState = AppState.of(context);
     return Container(
       decoration: BoxDecoration(
         color: colorScheme.surface,
@@ -54,35 +56,35 @@ class _Main_Nav_5_TabState extends State<Main_Nav_5_Tab> {
                 context: context,
                 icon: Icons.home_outlined,
                 selectedIcon: Icons.home,
-                label: 'Home',
+                label: appState.translate('tab_home'),
                 index: 0,
               ),
               _buildNavItem(
                 context: context,
                 icon: Icons.people_outline,
                 selectedIcon: Icons.people,
-                label: 'Experts',
+                label: appState.translate('tab_experts'),
                 index: 1,
               ),
               _buildNavItem(
                 context: context,
                 icon: Icons.work_outline,
                 selectedIcon: Icons.work,
-                label: 'Jobs',
+                label: appState.translate('tab_job_board'),
                 index: 2,
               ),
               _buildNavItem(
                 context: context,
                 icon: Icons.store_outlined,
                 selectedIcon: Icons.store,
-                label: 'Shop',
+                label: appState.translate('tab_shop'),
                 index: 3,
               ),
               _buildNavItem(
                 context: context,
                 icon: Icons.chat_bubble_outline,
                 selectedIcon: Icons.chat_bubble,
-                label: 'Chats',
+                label: appState.translate('tab_chats'),
                 index: 4,
               ),
             ],
