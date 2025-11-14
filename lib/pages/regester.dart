@@ -385,7 +385,10 @@ class _RegesterState extends State<Regester> {
                               color: Color(0xffffffff),
                             ),
                             SizedBox(height: 4.0),
-                            Text('Client', style: TextStyle()),
+                            Text(
+                              'Client',
+                              style: TextStyle(color: Color(0xffffffff)),
+                            ),
                           ],
                         ),
                       ),
@@ -412,13 +415,17 @@ class _RegesterState extends State<Regester> {
                     ),
                   ),
                   const SizedBox(height: 8.0),
-                  Text(
-                    _selectedUserType == UserType.client
-                        ? 'I want to hire or buy projects'
-                        : 'I want to find work or sell projects',
-                    textAlign: TextAlign.center,
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  FlexSizedBox(
+                    width: 345.0,
+                    height: 23.0,
+                    child: Text(
+                      _selectedUserType == UserType.client
+                          ? 'I want to hire or buy projects'
+                          : 'I want to find work or sell projects',
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 32.0),

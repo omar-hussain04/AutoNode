@@ -111,9 +111,7 @@ class _LoginState extends State<Login> {
                   Text(
                     'Login to continue to AutoNode',
                     textAlign: TextAlign.center,
-                    style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                      color: Theme.of(context).colorScheme.onSurfaceVariant,
-                    ),
+                    style: Theme.of(context).textTheme.titleMedium,
                   ),
                   const SizedBox(height: 48.0),
                   TextFormField(
