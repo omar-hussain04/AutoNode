@@ -9,6 +9,116 @@
             "deps": [
                 "lib/pages/home_page.dart"
             ]
+        },
+        {
+            "x": 979.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Chats()",
+            "deps": [
+                "lib/pages/chats.dart"
+            ]
+        },
+        {
+            "x": 1470.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Experts()",
+            "deps": [
+                "lib/pages/experts.dart"
+            ]
+        },
+        {
+            "x": 1952.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const JobBoard()",
+            "deps": [
+                "lib/pages/job_board.dart"
+            ]
+        },
+        {
+            "x": 2461.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const ProjectShop()",
+            "deps": [
+                "lib/pages/project_shop.dart"
+            ]
+        },
+        {
+            "x": -0.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Login()",
+            "deps": [
+                "lib/pages/login.dart"
+            ]
+        },
+        {
+            "x": 0.0,
+            "y": 1135.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Regester()",
+            "deps": [
+                "lib/pages/regester.dart"
+            ]
+        },
+        {
+            "x": 500.0,
+            "y": 2018.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Profile()",
+            "deps": [
+                "lib/pages/profile.dart"
+            ]
+        },
+        {
+            "x": 500.0,
+            "y": 1135.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Settings()",
+            "deps": [
+                "lib/pages/settings.dart"
+            ]
+        },
+        {
+            "x": 1470.0,
+            "y": 1135.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const ExpertProfile()",
+            "deps": [
+                "lib/pages/expert_profile.dart"
+            ]
+        },
+        {
+            "x": 3019.0,
+            "y": 200.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Post()",
+            "deps": [
+                "lib/pages/post.dart"
+            ]
+        },
+        {
+            "x": 2461.0,
+            "y": 1305.0,
+            "w": 400.0,
+            "h": 70.0,
+            "widget": "const MainNavWithPost()",
+            "deps": [
+                "lib/components/main_nav_with_post.dart"
+            ]
         }
     ]
 }
