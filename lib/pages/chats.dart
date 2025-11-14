@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:autonode_1/models/conversation.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/components/conversation_card.dart';
-import 'package:autonode_1/components/main_nav_with_post.dart';
 
 @NowaGenerated()
 class Chats extends StatefulWidget {
@@ -212,7 +211,6 @@ class _ChatsState extends State<Chats> {
           ],
         ),
       ),
-      bottomNavigationBar: const MainNavWithPost(currentIndex: 3),
     );
   }
 }

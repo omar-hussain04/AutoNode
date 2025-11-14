@@ -4,7 +4,6 @@ import 'package:autonode_1/pages/home_page.dart';
 import 'package:autonode_1/pages/experts.dart';
 import 'package:autonode_1/pages/job_board.dart';
 import 'package:autonode_1/pages/chats.dart';
-import 'package:autonode_1/pages/post.dart';
 
 @NowaGenerated({'auto-width': 393.0, 'auto-height': 808.0})
 class MainNavWithPost extends StatefulWidget {
@@ -51,40 +50,7 @@ class _MainNavWithPostState extends State<MainNavWithPost> {
     return Stack(
       clipBehavior: Clip.none,
       alignment: Alignment.bottomCenter,
-      children: [
-        Positioned(
-          bottom: 20.0,
-          child: Container(
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              boxShadow: [
-                BoxShadow(
-                  color: Theme.of(
-                    context,
-                  ).colorScheme.primary.withValues(alpha: 0.4),
-                  blurRadius: 12.0,
-                  offset: const Offset(0.0, 4.0),
-                ),
-              ],
-            ),
-            child: FloatingActionButton(
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const Post()),
-                );
-              },
-              elevation: 0.0,
-              backgroundColor: Theme.of(context).colorScheme.primary,
-              child: Icon(
-                Icons.add,
-                size: 32.0,
-                color: Theme.of(context).colorScheme.onPrimary,
-              ),
-            ),
-          ),
-        ),
-      ],
+      children: [],
     );
   }
 }

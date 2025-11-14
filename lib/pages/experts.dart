@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
-import 'package:autonode_1/components/main_nav_with_post.dart';
+import 'package:autonode_1/models/specialist.dart';
+import 'package:autonode_1/pages/expert_profile.dart';
+import 'package:autonode_1/models/review.dart';
 
 @NowaGenerated()
 class Experts extends StatefulWidget {
@@ -706,7 +708,6 @@ class _ExpertsState extends State<Experts> {
           ],
         ),
       ),
-      bottomNavigationBar: const MainNavWithPost(currentIndex: 1),
     );
   }
 }

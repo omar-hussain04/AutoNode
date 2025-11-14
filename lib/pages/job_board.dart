@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/job_details.dart';
-import 'package:autonode_1/components/main_nav_with_post.dart';
 
 @NowaGenerated()
 class JobBoard extends StatefulWidget {
@@ -719,7 +718,6 @@ class _JobBoardState extends State<JobBoard> {
           ],
         ),
       ),
-      bottomNavigationBar: const MainNavWithPost(currentIndex: 2),
     );
   }
 }

@@ -3,7 +3,6 @@ import 'package:autonode_1/models/shop_project.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/components/filter_modal.dart';
 import 'package:autonode_1/components/project_shop_card.dart';
-import 'package:autonode_1/components/main_nav_with_post.dart';
 
 @NowaGenerated()
 class ProjectShop extends StatefulWidget {
@@ -125,8 +124,6 @@ class _ProjectShopState extends State<ProjectShop> {
       return true;
     }).toList();
   }
-
-  int currentIndex = 0;
 
   void _openFilterModal() {
     showModalBottomSheet(
@@ -344,68 +341,8 @@ class _ProjectShopState extends State<ProjectShop> {
                           ProjectShopCard(project: _filteredProjects[index]),
                     ),
             ),
-            FlexSizedBox(
-              width: 393.0,
-              height: 58.0,
-              child: Container(
-                decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Theme.of(
-                        context,
-                      ).colorScheme.shadow.withValues(alpha: 0.1),
-                      blurRadius: 8.0,
-                      offset: const Offset(0.0, -2),
-                    ),
-                  ],
-                ),
-                child: BottomNavigationBar(
-                  type: BottomNavigationBarType.fixed,
-                  backgroundColor: Theme.of(context).colorScheme.surface,
-                  selectedItemColor: Theme.of(context).colorScheme.primary,
-                  unselectedItemColor: Theme.of(
-                    context,
-                  ).colorScheme.onSurfaceVariant,
-                  selectedLabelStyle: const TextStyle(
-                    fontWeight: FontWeight.w600,
-                  ),
-                  showUnselectedLabels: true,
-                  items: const [
-                    BottomNavigationBarItem(
-                      icon: Icon(Icons.home_outlined),
-                      activeIcon: Icon(Icons.home),
-                      label: 'Home',
-                    ),
-                    BottomNavigationBarItem(
-                      icon: Icon(Icons.people_outline),
-                      activeIcon: Icon(Icons.people),
-                      label: 'Experts',
-                    ),
-                    BottomNavigationBarItem(
-                      icon: Icon(Icons.work_outline),
-                      activeIcon: Icon(Icons.work),
-                      label: 'Jobs',
-                    ),
-                    BottomNavigationBarItem(
-                      icon: Icon(Icons.chat_bubble_outline),
-                      activeIcon: Icon(Icons.chat_bubble),
-                      label: 'Chats',
-                    ),
-                  ],
-                  currentIndex: currentIndex,
-                  onTap: (value) {
-                    currentIndex = value;
-                    setState(() {});
-                  },
-                ),
-              ),
-            ),
           ],
         ),
-      ),
-      bottomNavigationBar: const Placeholder(
-        fallbackHeight: 100.0,
-        fallbackWidth: 100.0,
       ),
     );
   }
