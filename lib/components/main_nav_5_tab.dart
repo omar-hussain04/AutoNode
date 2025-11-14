@@ -5,9 +5,9 @@ import 'package:nowa_runtime/nowa_runtime.dart';
 class Main_Nav_5_Tab extends StatefulWidget {
   @NowaGenerated({'loader': 'auto-constructor'})
   const Main_Nav_5_Tab({
-    super.key,
     required this.currentIndex,
     required this.onTap,
+    super.key,
   });
 
   final int currentIndex;

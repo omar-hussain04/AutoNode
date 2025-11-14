@@ -114,17 +114,12 @@ class _RegesterState extends State<Regester> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Container(
-                    width: 120.0,
-                    height: 120.0,
-                    decoration: BoxDecoration(
-                      color: Theme.of(context).colorScheme.primaryContainer,
-                      shape: BoxShape.circle,
-                    ),
-                    child: Icon(
-                      Icons.auto_awesome,
-                      size: 60.0,
-                      color: Theme.of(context).colorScheme.onPrimaryContainer,
+                  const FlexSizedBox(
+                    width: 330.0,
+                    height: 100.0,
+                    child: Image(
+                      image: AssetImage('assets/Asset 2@4x.png'),
+                      fit: BoxFit.scaleDown,
                     ),
                   ),
                   const SizedBox(height: 32.0),
@@ -142,6 +137,7 @@ class _RegesterState extends State<Regester> {
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                       color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      fontSize: 11.0,
                     ),
                   ),
                   const SizedBox(height: 40.0),

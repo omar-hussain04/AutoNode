@@ -6,9 +6,9 @@ import 'package:autonode_1/pages/post.dart';
 class MainNavWithPost extends StatefulWidget {
   @NowaGenerated({'loader': 'auto-constructor'})
   const MainNavWithPost({
-    super.key,
     required this.currentIndex,
     required this.onTap,
+    super.key,
   });
 
   final int currentIndex;

@@ -119,6 +119,66 @@
             "deps": [
                 "lib/pages/nav_bar_page.dart"
             ]
+        },
+        {
+            "x": 4688.0,
+            "y": 257.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const FilterModal()",
+            "deps": [
+                "lib/components/filter_modal.dart"
+            ]
+        },
+        {
+            "x": 5234.0,
+            "y": 257.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const Main_Nav_5_Tab()",
+            "deps": [
+                "lib/components/main_nav_5_tab.dart"
+            ]
+        },
+        {
+            "x": 5234.0,
+            "y": 1232.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const MainNavWithPost()",
+            "deps": [
+                "lib/components/main_nav_with_post.dart"
+            ]
+        },
+        {
+            "x": 4688.0,
+            "y": 1232.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const CreateShopProduct()",
+            "deps": [
+                "lib/pages/create_shop_product.dart"
+            ]
+        },
+        {
+            "x": 5715.0,
+            "y": 1232.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const JobDetails()",
+            "deps": [
+                "lib/pages/job_details.dart"
+            ]
+        },
+        {
+            "x": 24.0,
+            "y": 600.0,
+            "w": 345.0,
+            "h": 48.0,
+            "widget": "TextFormField(keyboardType:TextInputType.emailAddress,decoration:InputDecoration(labelText:'Email Address',hintText:'Enter your email',prefixIcon:Icon(Icons.email_outlined,color:Theme.of(context).colorScheme.onSurfaceVariant,),filled:true,fillColor:Theme.of(context).colorScheme.surfaceContainerHighest,border:OutlineInputBorder(borderRadius:BorderRadius.circular(12.0),borderSide:BorderSide.none),enabledBorder:OutlineInputBorder(borderRadius:BorderRadius.circular(12.0),borderSide:BorderSide.none),focusedBorder:OutlineInputBorder(borderRadius:BorderRadius.circular(12.0),borderSide:BorderSide(color:Theme.of(context).colorScheme.primary,width:2.0)),errorBorder:OutlineInputBorder(borderRadius:BorderRadius.circular(12.0),borderSide:BorderSide(color:Theme.of(context).colorScheme.error,width:2.0)),),validator:(value){\n  if(value == null || value!.isEmpty){\n  return 'Please enter your email';\n}\n  if(!value!.contains('@')){\n  return 'Please enter a valid email';\n}\n  return null;\n},)",
+            "deps": [
+                "lib/pages/login.dart"
+            ]
         }
     ]
 }

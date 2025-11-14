@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/home_page.dart';
+import 'package:autonode_1/pages/forgot_password.dart';
 import 'package:autonode_1/pages/regester.dart';
 
 @NowaGenerated()
@@ -16,8 +17,6 @@ class Login extends StatefulWidget {
 
 @NowaGenerated()
 class _LoginState extends State<Login> {
-  final TextEditingController _emailController = TextEditingController();
-
   final TextEditingController _passwordController = TextEditingController();
 
   final _formKey = GlobalKey<FormState>();
@@ -85,17 +84,12 @@ class _LoginState extends State<Login> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Container(
-                    width: 120.0,
-                    height: 120.0,
-                    decoration: BoxDecoration(
-                      color: Theme.of(context).colorScheme.primaryContainer,
-                      shape: BoxShape.circle,
-                    ),
-                    child: Icon(
-                      Icons.auto_awesome,
-                      size: 60.0,
-                      color: Theme.of(context).colorScheme.onPrimaryContainer,
+                  const FlexSizedBox(
+                    width: 330.0,
+                    height: 100.0,
+                    child: Image(
+                      image: AssetImage('assets/Asset 2@4x.png'),
+                      fit: BoxFit.scaleDown,
                     ),
                   ),
                   const SizedBox(height: 32.0),
@@ -114,53 +108,6 @@ class _LoginState extends State<Login> {
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
                   const SizedBox(height: 48.0),
-                  TextFormField(
-                    controller: _emailController,
-                    keyboardType: TextInputType.emailAddress,
-                    decoration: InputDecoration(
-                      labelText: 'Email Address',
-                      hintText: 'Enter your email',
-                      prefixIcon: Icon(
-                        Icons.email_outlined,
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      ),
-                      filled: true,
-                      fillColor: Theme.of(
-                        context,
-                      ).colorScheme.surfaceContainerHighest,
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(12.0),
-                        borderSide: BorderSide.none,
-                      ),
-                      enabledBorder: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(12.0),
-                        borderSide: BorderSide.none,
-                      ),
-                      focusedBorder: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(12.0),
-                        borderSide: BorderSide(
-                          color: Theme.of(context).colorScheme.primary,
-                          width: 2.0,
-                        ),
-                      ),
-                      errorBorder: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(12.0),
-                        borderSide: BorderSide(
-                          color: Theme.of(context).colorScheme.error,
-                          width: 2.0,
-                        ),
-                      ),
-                    ),
-                    validator: (value) {
-                      if (value == null || value!.isEmpty) {
-                        return 'Please enter your email';
-                      }
-                      if (!value!.contains('@')) {
-                        return 'Please enter a valid email';
-                      }
-                      return null;
-                    },
-                  ),
                   const SizedBox(height: 16.0),
                   TextFormField(
                     controller: _passwordController,
@@ -230,7 +177,7 @@ class _LoginState extends State<Login> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => ForgotPassword(),
+                            builder: (context) => const ForgotPassword(),
                           ),
                         );
                       },
