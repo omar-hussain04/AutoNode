@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/profile.dart';
+import 'package:autonode_1/pages/post.dart';
 import 'package:autonode_1/pages/settings.dart';
 
 @NowaGenerated()
@@ -99,6 +100,25 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ),
                   ),
+                  IconButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const Post()),
+                      );
+                    },
+                    icon: Icon(
+                      Icons.add_circle_outline,
+                      color: colorScheme.primary,
+                    ),
+                    style: IconButton.styleFrom(
+                      backgroundColor: colorScheme.primaryContainer.withValues(
+                        alpha: 0.5,
+                      ),
+                    ),
+                    tooltip: 'Create Post',
+                  ),
+                  const SizedBox(width: 8.0),
                   IconButton(
                     onPressed: () {
                       Navigator.push(

@@ -3,8 +3,9 @@ import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/home_page.dart';
 import 'package:autonode_1/pages/experts.dart';
 import 'package:autonode_1/pages/job_board.dart';
+import 'package:autonode_1/pages/project_shop.dart';
 import 'package:autonode_1/pages/chats.dart';
-import 'package:autonode_1/components/main_nav_with_post.dart';
+import 'package:autonode_1/components/main_nav_5_tab.dart';
 
 @NowaGenerated()
 class NavBarPage extends StatefulWidget {
@@ -35,6 +36,9 @@ class _NavBarPageState extends State<NavBarPage> {
         currentPage = const JobBoard();
         break;
       case 3:
+        currentPage = const ProjectShop();
+        break;
+      case 4:
         currentPage = const Chats();
         break;
       default:
@@ -42,7 +46,7 @@ class _NavBarPageState extends State<NavBarPage> {
     }
     return Scaffold(
       body: currentPage,
-      bottomNavigationBar: MainNavWithPost(
+      bottomNavigationBar: Main_Nav_5_Tab(
         currentIndex: currentTabIndex,
         onTap: (index) {
           setState(() {
