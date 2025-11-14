@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:autonode_1/models/conversation.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
-import 'package:autonode_1/pages/chat_details.dart';
 
 @NowaGenerated()
 class ConversationCard extends StatelessWidget {

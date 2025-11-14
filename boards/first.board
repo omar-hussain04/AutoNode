@@ -112,12 +112,12 @@
         },
         {
             "x": 2461.0,
-            "y": 1305.0,
-            "w": 400.0,
-            "h": 70.0,
-            "widget": "const MainNavWithPost()",
+            "y": 1135.0,
+            "w": 393.0,
+            "h": 808.0,
+            "widget": "const NavBarPage()",
             "deps": [
-                "lib/components/main_nav_with_post.dart"
+                "lib/pages/nav_bar_page.dart"
             ]
         }
     ]

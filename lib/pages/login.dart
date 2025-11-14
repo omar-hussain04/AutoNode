@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:autonode_1/pages/home_page.dart';
+import 'package:autonode_1/pages/regester.dart';
 
 @NowaGenerated()
 class Login extends StatefulWidget {
@@ -284,7 +285,9 @@ class _LoginState extends State<Login> {
                         onPressed: () {
                           Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (context) => Regester()),
+                            MaterialPageRoute(
+                              builder: (context) => const Regester(),
+                            ),
                           );
                         },
                         style: TextButton.styleFrom(
