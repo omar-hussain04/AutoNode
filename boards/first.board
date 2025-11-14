@@ -111,24 +111,13 @@
             ]
         },
         {
-            "x": 3019.0,
-            "y": 1166.0,
+            "x": 2769.0,
+            "y": 1176.0,
             "w": 393.0,
             "h": 808.0,
             "widget": "const NavBarPage()",
             "deps": [
                 "lib/pages/nav_bar_page.dart"
-            ]
-        },
-        {
-            "x": 3043.0,
-            "y": 376.0,
-            "w": 345.0,
-            "h": 272.0,
-            "widget": "_PostOptionCard(icon:Icons.work_outline,title:'Post a Job Request',description:'Hire a specialist to build a custom automation for your project.',color:Theme.of(context).colorScheme.primaryContainer,onTap:(){\n  Navigator.push(context,MaterialPageRoute(builder:(context) => const CreateJobPost()));\n},)",
-            "deps": [
-                "lib/pages/post.dart",
-                "lib/pages/create_job_post.dart"
             ]
         }
     ]

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
+import 'package:autonode_1/pages/create_job_post.dart';
 
 @NowaGenerated()
 class Post extends StatefulWidget {
@@ -131,6 +132,25 @@ class _PostState extends State<Post> {
               ),
               const SizedBox(height: 32.0),
               const SizedBox(height: 20.0),
+              FlexSizedBox(
+                width: 345.0,
+                height: 272.0,
+                child: _PostOptionCard(
+                  icon: Icons.work_outline,
+                  title: 'Post a Job Request',
+                  description:
+                      'Hire a specialist to build a custom automation for your project.',
+                  color: Theme.of(context).colorScheme.primaryContainer,
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const CreateJobPost(),
+                      ),
+                    );
+                  },
+                ),
+              ),
               FlexSizedBox(
                 width: 345.0,
                 height: 272.0,
